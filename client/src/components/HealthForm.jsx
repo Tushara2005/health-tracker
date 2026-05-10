@@ -13,7 +13,7 @@ function HealthForm({ onSubmit }) {
   const handleSubmit = async e => {
     e.preventDefault();
     const token = localStorage.getItem('token');
-    await axios.post('http://localhost:5000/api/health', form, {
+    await axios.post('https://health-tracker-api-bw2t.onrender.com/api/health', form, {
       headers: { Authorization: `Bearer ${token}` }
     });
     onSubmit();

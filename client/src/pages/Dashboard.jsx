@@ -10,7 +10,7 @@ function Dashboard() {
 
   const fetchEntries = async () => {
     const token = localStorage.getItem('token');
-    const res = await axios.get('http://localhost:5000/api/health', {
+    const res = await axios.get('https://health-tracker-api-bw2t.onrender.com/api/health', {
       headers: { Authorization: `Bearer ${token}` }
     });
     setEntries(res.data);
